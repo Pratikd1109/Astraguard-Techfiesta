@@ -1,0 +1,28 @@
+# ── Excluded documents ──────────────────────────────────────────
+ResearchPaper.docx
+*.docx
+
+# ── IDE / editor folders ────────────────────────────────────────
+.idea/
+.vscode/
+
+# ── Java / Maven build output ───────────────────────────────────
+target/
+build/
+*.class
+*.jar
+*.log
+
+# ── Node (dashboard) ────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── Local credential overrides (never commit real secrets) ───────
+**/application-local.yml
+application-local.yml
+
+# ── OS junk ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
